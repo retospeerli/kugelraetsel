@@ -9,7 +9,7 @@
 <div id="result" class="overlay" hidden><div class="panel"><div class="eyebrow">MISSION FEHLGESCHLAGEN</div><h1>Game Over</h1><p id="reason"></p><button id="restart">Neu starten</button></div></div><div id="successHint" hidden>Mission geschafft! Der Zugangscode steht hinter der geöffneten Tür.</div>
 <script id="logic">
 /* Pure game model. Independent of Three.js and audio. */
-const ACCESS_CODE = "638291";
+const ACCESS_CODE = "764333";
 class Puzzle {
  constructor(random=Math.random){this.random=random;this.reset()}
  reset(){const candidates=Array.from({length:9},(_,i)=>i).filter(i=>i!==this.heavy);this.heavy=candidates[Math.floor(this.random()*candidates.length)];this.locations=Array(9).fill('tray');this.attempts=0;this.phase='ready';this.deadline=0;this.code=null;this.finalUsed=false;this.lastResult=null}
